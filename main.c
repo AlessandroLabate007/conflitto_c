@@ -5,6 +5,6 @@
 
 int main() {
     printf("Il valore e': %d\n", VALORE);
-    printf("\nMartino");
+    printf("\nAlessandro");
     return 0;
 }
